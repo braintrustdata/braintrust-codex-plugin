@@ -27,6 +27,10 @@ review URL is not a verified install-time default.
 
 The sections below describe optional tracing setup only.
 
+Images and inline files available in Codex transcripts are uploaded as Braintrust
+attachments in turn inputs, LLM inputs, and tool outputs. Hosted file IDs remain
+references when the transcript does not include the file bytes.
+
 ## Quickstart
 
 Install Codex and the
@@ -34,7 +38,7 @@ Install Codex and the
 
 ```bash
 bt login
-bt trace enable codex --project my-coding-agent
+bt trace install codex --project my-coding-agent
 ```
 
 Setup adds the published marketplace, installs the plugin, and saves routing
